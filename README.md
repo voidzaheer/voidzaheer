@@ -4,7 +4,7 @@
 
 # 影の中で、コードを書く。
 ### KAGE NO NAKA DE, CODE WO KAKU.
-**ZAHEER — SOFTWARE ENGINEERING STUDENT**
+**ZAHEER — SOFTWARE ENGINEER**
 
 *“Every great story begins with a single line.”*
 
